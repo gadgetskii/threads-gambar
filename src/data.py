@@ -60,7 +60,7 @@ D={
 79:('BILIK AIR BERBAU?', 'Kotoran degil melekat', 'Malu tetamu datang', 'Seaways pembersih bilik air', 'Cuci dan buang bau'),
 80:('SELUAR KETAT, RIMAS?', 'Susah nak duduk', 'Panas sepanjang hari', 'GEWORTH seluar cargo baggy', 'Longgar, pinggang getah'),
 81:('ORANG SKODENG PHONE?', 'Dalam LRT, dalam lif', 'Skrin mudah calar', 'Furycube privacy glass', 'Gelap dari tepi, lindung skrin'),
-82:('EARBUDS ASYIK JATUH?', 'Sakit telinga lama-lama', 'Bunyi tak puas', 'GOOJODOQ headphone BT 5.3', 'Selesa, sambungan stabil'),
+82:('EARBUDS LAMA DAH ROSAK?', 'Bunyi sebelah je keluar', 'Bateri cepat habis', 'GOOJODOQ earbuds BT 5.3', 'Sambungan stabil, bunyi jelas'),
 83:('JORAN BERAT, SUSAH BAWA?', 'Panjang tak muat kereta', 'Tangan cepat lenguh', 'Joran carbon fiber', 'Ringan, mudah alih'),
 84:('ANAK NAK MAIN LAPTOP?', 'Takut rosak laptop sebenar', 'Nak belajar sambil main', 'Vtech 30 in 1 kids laptop', 'Belajar huruf dan nombor'),
 85:('BILIK PANAS, SILAU?', 'Matahari pagi masuk', 'Tidur terganggu', 'Lovhome langsir blackout', 'Halang cahaya, bilik redup'),
